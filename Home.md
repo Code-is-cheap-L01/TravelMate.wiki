@@ -1,4 +1,3 @@
-```
 # 🚀 Welcome to [Tên Nhóm / Tên Dự Án] Wiki
 
 Welcome to the official documentation wiki for our Mobile Development Project.
@@ -27,5 +26,3 @@ Welcome to the official documentation wiki for our Mobile Development Project.
 
 ---
 *Trang Wiki này được tạo để quản lý và theo dõi tiến độ dự án cho Assignment 1.*
-
-```
