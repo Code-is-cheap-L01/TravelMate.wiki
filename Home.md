@@ -18,10 +18,10 @@ Welcome to the official documentation wiki for our Mobile Development Project.
 ## 👥 Team Members
 | STT | MSSV / MSHV | Họ và tên | Vai trò phân công | GitHub Handle |
 |:---:|:---:|---|---|---|
-| 1 | [MSSV] | [Họ tên Nhóm trưởng] | Project Manager / Leader | @[username] |
-| 2 | [MSSV] | [Họ tên Thành viên 2] | Market Research Lead | @[username] |
+| 1 | [MSSV] | [Họ tên Nhóm trưởng] | Project Manager | @[username] |
+| 2 | [MSSV] | [Họ tên Thành viên 2] | Market Research | @[username] |
 | 3 | [MSSV] | [Họ tên Thành viên 3] | Business Analyst | @[username] |
-| 4 | [MSSV] | [Họ tên Thành viên 4] | Product Owner / Feature Lead | @[username] |
+| 4 | [MSSV] | [Họ tên Thành viên 4] | Product Owner | @[username] |
 | 5 | [MSSV] | [Họ tên Thành viên 5] | UI/UX Designer | @[username] |
 
 ---
