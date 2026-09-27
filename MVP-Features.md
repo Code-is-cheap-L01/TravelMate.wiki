@@ -30,8 +30,8 @@ quadrantChart
     y-axis Low Impact --> High Impact
     quadrant-1 Task trọng điểm
     quadrant-2 Ưu tiên làm ngay
-    quadrant-3 Tốn công ít lợi
-    quadrant-4 Làm khi rảnh
+    quadrant-3 Làm khi rảnh
+    quadrant-4 Tốn công ít lợi
     Lich Trinh Cong Tac: [0.45, 0.85]
     Chot So Chi Tieu: [0.5, 0.9]
     Live Trip Mode: [0.75, 0.8]
