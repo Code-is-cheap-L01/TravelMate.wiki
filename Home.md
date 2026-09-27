@@ -16,12 +16,12 @@ Chào mừng bạn đến với trang Wiki tài liệu chính thức cho dự á
 ---
 
 ## Thành viên nhóm
-| STT | MSSV / MSHV | Họ và tên | Vai trò phân công | GitHub Handle |
+| STT | MSSV | Họ và tên | Vai trò phân công | GitHub Handle |
 |:---:|:---:|---|---|---|
 | 1 | 2313284 | Nguyễn Đức Thịnh | Project Manager | [Thinkj07](https://github.com/Thinkj07)  |
 | 2 | 2310380 | Bùi Tuấn Cường | Member | [BuiCuongTuan](https://github.com/BuiCuongTuan) |
 | 3 | 2310467 | Lê Khánh Duy | Member | [KDUY-Hi](https://github.com/KDUY-Hi) |
-| 4 | 2313079 | Nguyễn Chí Thanh | Member | @[username] |
+| 4 | 2313079 | Nguyễn Chí Thanh | Member | [thanhthanhni](https://github.com/thanhthanhni) |
 | 5 | 2313180 | Huỳnh Võ Quốc Thắng | Member | [hthangne](https://github.com/hthangne) |
 
 ---
