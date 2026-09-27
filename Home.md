@@ -1,12 +1,12 @@
-# 🚀 Welcome to TravelMate Wiki
+# Chào mừng đến với TravelMate Wiki
 
 Chào mừng bạn đến với trang Wiki tài liệu chính thức cho dự án TravelMate của chúng tôi.
 
 ---
 
-## 📌 Navigation &amp; Quick Links
-* 📊 **GitHub Project Board**: [Nhấn vào đây](https://github.com/orgs/Code-is-cheap-L01/projects/2/views/1)
-* 📚 **Project Documentation**:
+## Điều hướng và liên kết
+* 📊 **Bảng Github Project**: [Nhấn vào đây](https://github.com/orgs/Code-is-cheap-L01/projects/2/views/1)
+* 📚 **Tài liệu dự án**:
   1. [[Project Overview|Project-Overview]]
   2. [[Market Research|Market-Research]]
   3. [[Business Canvas|Business-Canvas]]
@@ -15,7 +15,7 @@ Chào mừng bạn đến với trang Wiki tài liệu chính thức cho dự á
 
 ---
 
-## 👥 Team Members
+## Thành viên nhóm
 | STT | MSSV / MSHV | Họ và tên | Vai trò phân công | GitHub Handle |
 |:---:|:---:|---|---|---|
 | 1 | 2313284 | Nguyễn Đức Thịnh | Project Manager | [Thinkj07](https://github.com/Thinkj07)  |
