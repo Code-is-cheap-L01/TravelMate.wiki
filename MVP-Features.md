@@ -37,7 +37,7 @@ quadrantChart
     Live Trip Mode: [0.75, 0.8]
     Du Bao Thoi Tiet: [0.2, 0.4]
     Checklist Chuan Bi: [0.25, 0.45]
-    Goi Y AI Thong Minh: [0.85, 0.55]
+    Goi Y AI Thong Minh: [0.85, 0.45]
 ```
 
 | Tính năng                              | Impact                          | Effort     | Phân loại            |
