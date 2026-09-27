@@ -1,11 +1,11 @@
-# 🚀 Welcome to [Tên Nhóm / Tên Dự Án] Wiki
+# 🚀 Welcome to TravelMate Wiki
 
-Welcome to the official documentation wiki for our Mobile Development Project.
+Chào mừng bạn đến với trang Wiki tài liệu chính thức cho dự án TravelMate của chúng tôi.
 
 ---
 
 ## 📌 Navigation &amp; Quick Links
-* 📊 **GitHub Project Board**: [Dán link GitHub Projects Board tại đây]
+* 📊 **GitHub Project Board**: [Nhấn vào đây](https://github.com/orgs/Code-is-cheap-L01/projects/2/views/1)
 * 📚 **Project Documentation**:
   1. [[Project Overview|Project-Overview]]
   2. [[Market Research|Market-Research]]
@@ -18,11 +18,11 @@ Welcome to the official documentation wiki for our Mobile Development Project.
 ## 👥 Team Members
 | STT | MSSV / MSHV | Họ và tên | Vai trò phân công | GitHub Handle |
 |:---:|:---:|---|---|---|
-| 1 | [MSSV] | [Họ tên Nhóm trưởng] | Project Manager | @[username] |
-| 2 | [MSSV] | [Họ tên Thành viên 2] | Market Research | @[username] |
-| 3 | [MSSV] | [Họ tên Thành viên 3] | Business Analyst | @[username] |
-| 4 | [MSSV] | [Họ tên Thành viên 4] | Product Owner | @[username] |
-| 5 | [MSSV] | [Họ tên Thành viên 5] | UI/UX Designer | @[username] |
+| 1 | 2313284 | Nguyễn Đức Thịnh | Project Manager | [Thinkj07](https://github.com/Thinkj07)  |
+| 2 | 2310380 | Bùi Tuấn Cường | Member | [BuiCuongTuan](https://github.com/BuiCuongTuan) |
+| 3 | 2310467 | Lê Khánh Duy | Member | [KDUY-Hi](https://github.com/KDUY-Hi) |
+| 4 | 2313079 | Nguyễn Chí Thanh | Member | @[username] |
+| 5 | 2313180 | Huỳnh Võ Quốc Thắng | Member | [hthangne](https://github.com/hthangne) |
 
 ---
-*Trang Wiki này được tạo để quản lý và theo dõi tiến độ dự án cho Assignment 1.*
+*Trang Wiki này được tạo để quản lý và theo dõi tiến độ dự án TravelMate.*
