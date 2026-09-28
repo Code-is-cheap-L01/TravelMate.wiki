@@ -6,7 +6,7 @@
 |---|---|---|
 | - Google Maps / Google Places<br>- Weather API<br>- Cloud Storage<br>- OpenStreetMap| - Quản lý lịch trình nhóm<br>- Trip Mode & GPS <br>- Expense & Split Bill <br>- Realtime Collaboration  | - Một nơi cho Plan → Explore → Track → Settle<br>- Đồng bộ lịch trình realtime <br>- Trip Mode giảm thao tác khi đang đi<br>-  Tối ưu quyết toán công nợ|
 | **Customer Relationships** | **Customer Segments** | **Key Resources** |
-| - Self-service qua mobile app<br>- Cộng tác nhóm realtime <br>- Push notification / nhắc lịch <br>- Hỗ trợ người dùng trong quá trình sử dụng | - Bạn trẻ, sinh viên <br>- Người có thói quen tự tổ chức đi du lịch tự túc ngắn ngày <br>- Người thường xuyên đi du lịch nhóm <br>- Người dùng di động trong bối cảnh đang di chuyển, cần thao tác nhanh chóng ngoài thực địa.  | - Mobile App<br>- Backend + PostgreSQL <br>- Cloud Storage <br>- Maps / Places API  |
+| - Self-service<br>- Realtime collaboration <br>- Push notification<br>- In-trip support | - Bạn trẻ, sinh viên <br>- Trip ngắn 2–4 ngày <br>- Người thường xuyên đi du lịch nhóm <br>- Người dùng di động trong bối cảnh đang di chuyển | - Mobile App<br>- Backend + PostgreSQL <br>- Cloud Storage <br>- Maps / Places API  |
 | **Channels** | **Cost Structure** | **Revenue Streams** |
 | - [Kênh phân phối 1]<br>- [Kênh phân phối 2] | - [Chi phí 1]<br>- [Chi phí 2] | - [Nguồn thu 1]<br>- [Nguồn thu 2] |
 
