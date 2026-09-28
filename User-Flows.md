@@ -1,20 +1,28 @@
 # 🔄 User Flow Diagrams
+# User Flow Diagrams
 
-## 1. Feature 1: [Tên tính năng cốt lõi 1, ví dụ: Đăng ký / Đăng nhập]
-
-### 🖼️ Sơ đồ luồng (User Flow Diagram)
-
-![User Flow 1](https://cdn.sanity.io/images/599r6htc/regionalized/1ed7c3cf44293ac1ad87f33f0b0b8d2132ba75bd-2880x1440.png?q=75&fit=max&auto=format&dpr=0.75)
-
-*(Chèn hình ảnh sơ đồ hoặc mã Mermaid tại đây)*
-
-### 📝 Chi tiết từng bước (Step-by-Step)
-
-1. **Bước 1**: Người dùng mở ứng dụng và nhấn...
-2. **Bước 2**: Hệ thống hiển thị màn hình...
-3. **Bước 3**: Người dùng nhập thông tin và xác nhận.
+Tài liệu mô tả luồng thao tác của người dùng (User Flow) cho các tính năng cốt lõi trong ứng dụng **TravelMate**.
 
 ---
+
+## 1. Feature 1: Tạo chuyến đi (Create Trip)
+
+### 🗺️ Sơ đồ luồng (User Flow Diagram)
+```mermaid
+graph TD
+    classDef startEnd fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef process fill:#bbf,stroke:#333,stroke-width:1px;
+    classDef decision fill:#ff9,stroke:#333,stroke-width:1px;
+
+    A([Mở App / Trang chủ Home]) -->|Nhấn nút [+ Tạo chuyến đi mới]| B[Màn hình nhập thông tin Trip]:::process
+    B --> C[Nhập Tên chuyến đi, Mô tả & Chọn Ảnh Cover]:::process
+    C --> D[Chọn Ngày bắt đầu & Ngày kết thúc]:::process
+    D --> E[Thêm danh sách thành viên tham gia nhóm]:::process
+    E --> F{Kiểm tra thông tin hợp lệ?}:::decision
+    F -->|Thiếu / Sai thông tin| B
+    F -->|Hợp lệ| G[Nhấn nút Lưu / Tạo chuyến đi]:::process
+    G --> H[(Lưu dữ liệu vào PostgreSQL Backend)]:::process
+    H --> I([Chuyển hướng đến màn hình Chi tiết Chuyến đi]):::startEnd
 
 ## 2. Feature 2: [Tên tính năng cốt lõi 2, ví dụ: Đặt hàng / Thanh toán]
 
