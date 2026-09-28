@@ -97,7 +97,3 @@ quadrantChart
 | Dự Báo Thời Tiết    | Impact thấp hơn 3 nút thắt chính; có thể tích hợp API thời tiết đơn giản ở phase 2.                                         |
 | Checklist Chuẩn Bị  | Hỗ trợ tốt nhưng không phải bài toán lõi; ưu tiên thấp hơn.                                                                 |
 | Gợi Ý AI Thông Minh | Effort cao, cần dữ liệu người dùng thực tế để huấn luyện/tinh chỉnh gợi ý — chỉ khả thi sau khi có MVP và dữ liệu kiểm thử. |
-
----
-
-_Trang này được cập nhật dựa trên tài liệu TravelMate 5-Minute Quick Pitch — nhóm "Code is cheap"._
