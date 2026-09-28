@@ -2,13 +2,13 @@
 
 ## 1. Business Model Canvas (BMC)
 
-| **Key Partners** | **Key Activities** | **Value Propositions** |
+| <div align="center">**Problem**</div> | <div align="center">**Solution**</div> | <div align="center">**Value**</div> |
 |---|---|---|
-| - Google Maps / Google Places<br>- Weather API<br>- Cloud Storage<br>- OpenStreetMap| - Quản lý lịch trình nhóm<br>- Trip Mode & GPS <br>- Expense & Split Bill <br>- Realtime Collaboration  | - Một nơi cho Plan → Explore → Track → Settle<br>- Đồng bộ lịch trình realtime <br>- Trip Mode giảm thao tác khi đang đi<br>-  Tối ưu quyết toán công nợ|
-| **Customer Relationships** | **Customer Segments** | **Key Resources** |
-| - Self-service<br>- Realtime collaboration <br>- Push notification<br>- In-trip support | - Bạn trẻ, sinh viên <br>- Trip ngắn 2–4 ngày <br>- Người thường xuyên đi du lịch nhóm <br>- Người dùng di động trong bối cảnh đang di chuyển | - Mobile App<br>- Backend + PostgreSQL <br>- Cloud Storage <br>- Maps / Places API  |
-| **Channels** | **Cost Structure** | **Revenue Streams** |
-| - Mobile App<br>- App Store / Google Play <br>- Cộng đồng sinh viên <br>- Social media  | - Development & maintenance<br>- Server / database <br>- API <br>- Cloud storage | - Premium features<br>- Freemium <br>- Partnership |
+| **Thực trạng & Nỗi đau:**<br>- *Thực trạng nào đang diễn ra?*<br>- *Nỗi đau của ai là nhức nhối nhất?*<br>- *Hậu quả nếu không giải quyết là gì?* | **Cơ chế & Phương pháp:**<br>- *Cơ chế/Phương pháp nào giải quyết vấn đề?*<br>- *Luồng xử lý cốt lõi hoạt động ra sao?*<br>- *MVP tập trung vào tính năng nào?* | **Cải thiện cụ thể:**<br>- *Người dùng nhận được lợi ích rõ rệt nào?*<br>- *Tuyên bố giá trị độc nhất (UVP) là gì?*<br>- *Thay đổi trải nghiệm ra sao?* |
+| <div align="center">**Advantage**</div> | <div align="center">**Customer/User**</div> | <div align="center">**Metrics**</div> |
+| **Điểm vượt trội:**<br>- *Tại sao cách làm này tốt hơn đối thủ?*<br>- *Tận dụng lợi thế di động (Mobile-native) nào?*<br>- *Điều gì khó bị sao chép?* | **Chân dung đối tượng:**<br>- *Ai là người trực tiếp trải nghiệm/sử dụng?*<br>- *Bối cảnh & đặc điểm hành vi của họ là gì?*<br>- *Ai là người quyết định/chi trả?* | **Đo lường định lượng:**<br>- *Giá trị được đo lường thế nào so với mốc cơ sở?*<br>- *Chỉ số thể hiện mức độ hoàn thành tác vụ?*<br>- *Thước đo tốc độ/hiệu năng thực tế?* |
+| <div align="center">**Channels**</div> | <div align="center">**Cost**</div> | <div align="center">**Revenue**</div> |
+| - Mobile App<br>- App Store / Google Play<br>- Cộng đồng sinh viên<br>- Social media | - Development & maintenance<br>- Server / database<br>- API<br>- Cloud storage | - Premium features<br>- Freemium<br>- Partnership |
 
 ---
 ## 2. Unique Value Proposition (UVP)
