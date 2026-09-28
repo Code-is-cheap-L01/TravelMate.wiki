@@ -4,7 +4,7 @@
 
 | **Key Partners** | **Key Activities** | **Value Propositions** |
 |---|---|---|
-| - [Đối tác 1]<br>- [Đối tác 2] | - [Hoạt động 1]<br>- [Hoạt động 2] | - [Giá trị 1]<br>- [Giá trị 2] |
+| - Nhóm bạn trẻ, sinh viên<br>- Những người có thói quen tự tổ chức đi du lịch tự túc | - [Hoạt động 1]<br>- [Hoạt động 2] | - [Giá trị 1]<br>- [Giá trị 2] |
 | **Customer Relationships** | **Customer Segments** | **Key Resources** |
 | - [Mối quan hệ 1]<br>- [Mối quan hệ 2] | - [Phân khúc 1]<br>- [Phân khúc 2] | - [Tài nguyên 1]<br>- [Tài nguyên 2] |
 | **Channels** | **Cost Structure** | **Revenue Streams** |
