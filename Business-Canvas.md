@@ -8,7 +8,7 @@
 | **Customer Relationships** | **Customer Segments** | **Key Resources** |
 | - Self-service<br>- Realtime collaboration <br>- Push notification<br>- In-trip support | - Bạn trẻ, sinh viên <br>- Trip ngắn 2–4 ngày <br>- Người thường xuyên đi du lịch nhóm <br>- Người dùng di động trong bối cảnh đang di chuyển | - Mobile App<br>- Backend + PostgreSQL <br>- Cloud Storage <br>- Maps / Places API  |
 | **Channels** | **Cost Structure** | **Revenue Streams** |
-| - [Kênh phân phối 1]<br>- [Kênh phân phối 2] | - [Chi phí 1]<br>- [Chi phí 2] | - [Nguồn thu 1]<br>- [Nguồn thu 2] |
+| - Mobile App<br>- App Store / Google Play <br>- Cộng đồng sinh viên <br>- Social media  | - Development & maintenance<br>- Server / database <br>- API <br>- Cloud storage | - Premium features<br>- Freemium <br>- Partnership |
 
 ---
 ## 2. Unique Value Proposition (UVP)
