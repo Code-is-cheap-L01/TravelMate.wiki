@@ -6,7 +6,7 @@
 |---|---|---|
 | - Google Maps / Google Places<br>- Weather API<br>- Cloud Storage<br>- OpenStreetMap / các nguồn dữ liệu địa điểm | - Tạo và quản lý chuyến đi<br>- Lập & cộng tác chỉnh sửa lịch trình <br>- Trip Mode dựa trên GPS & thời gian <br>- Quản lý expense, Split Bill & quyết toán  | - Một chuỗi liền mạch: Lịch trình → Địa điểm → Chi phí → Người tham gia<br>- Realtime collaboration, cả nhóm nhìn cùng một lịch trình <br>- Trip Mode: tự hiển thị hoạt động tiếp theo, giảm thao tác khi đang di chuyển <br>-  Tối ưu công nợ, giảm số lần chuyển khoản cuối chuyến|
 | **Customer Relationships** | **Customer Segments** | **Key Resources** |
-| - [Mối quan hệ 1]<br>- [Mối quan hệ 2] | - [Phân khúc 1]<br>- [Phân khúc 2] | - [Tài nguyên 1]<br>- [Tài nguyên 2] |
+| - Self-service qua mobile app<br>- Cộng tác nhóm realtime <br>- Push notification / nhắc lịch <br>- Hỗ trợ người dùng trong quá trình sử dụng | - [Phân khúc 1]<br>- [Phân khúc 2] | - [Tài nguyên 1]<br>- [Tài nguyên 2] |
 | **Channels** | **Cost Structure** | **Revenue Streams** |
 | - [Kênh phân phối 1]<br>- [Kênh phân phối 2] | - [Chi phí 1]<br>- [Chi phí 2] | - [Nguồn thu 1]<br>- [Nguồn thu 2] |
 
