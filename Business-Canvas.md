@@ -4,7 +4,7 @@
 
 | **Key Partners** | **Key Activities** | **Value Propositions** |
 |---|---|---|
-| - Google Maps / Google Places<br>- Weather API<br>- Cloud Storage<br>- OpenStreetMap / các nguồn dữ liệu địa điểm | - Tạo và quản lý chuyến đi<br>- Lập & cộng tác chỉnh sửa lịch trình <br>- Trip Mode dựa trên GPS & thời gian <br>- Quản lý expense, Split Bill & quyết toán  | - [Giá trị 1]<br>- [Giá trị 2] |
+| - Google Maps / Google Places<br>- Weather API<br>- Cloud Storage<br>- OpenStreetMap / các nguồn dữ liệu địa điểm | - Tạo và quản lý chuyến đi<br>- Lập & cộng tác chỉnh sửa lịch trình <br>- Trip Mode dựa trên GPS & thời gian <br>- Quản lý expense, Split Bill & quyết toán  | - Một chuỗi liền mạch: Lịch trình → Địa điểm → Chi phí → Người tham gia<br>- Realtime collaboration, cả nhóm nhìn cùng một lịch trình <br>- Trip Mode: tự hiển thị hoạt động tiếp theo, giảm thao tác khi đang di chuyển <br>-  Tối ưu công nợ, giảm số lần chuyển khoản cuối chuyến|
 | **Customer Relationships** | **Customer Segments** | **Key Resources** |
 | - [Mối quan hệ 1]<br>- [Mối quan hệ 2] | - [Phân khúc 1]<br>- [Phân khúc 2] | - [Tài nguyên 1]<br>- [Tài nguyên 2] |
 | **Channels** | **Cost Structure** | **Revenue Streams** |
