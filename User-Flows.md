@@ -13,7 +13,7 @@ graph TD
     classDef process fill:#bbf,stroke:#333,stroke-width:1px;
     classDef decision fill:#ff9,stroke:#333,stroke-width:1px;
 
-    A([Mở App / Trang chủ Home]) -->|Nhấn nút [+ Tạo chuyến đi mới]| B[Màn hình nhập thông tin Trip]:::process
+    A([Mở App / Trang chủ Home]) -->|Nhấn nút Tạo chuyến đi mới| B[Màn hình nhập thông tin Trip]:::process
     B --> C[Nhập Tên chuyến đi, Mô tả & Chọn Ảnh Cover]:::process
     C --> D[Chọn Ngày bắt đầu & Ngày kết thúc]:::process
     D --> E[Thêm danh sách thành viên tham gia nhóm]:::process
