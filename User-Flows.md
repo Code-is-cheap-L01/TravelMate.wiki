@@ -24,13 +24,9 @@ graph TD
     H --> I([Chuyển hướng đến màn hình Chi tiết Chuyến đi]):::startEnd
 ```
 
-📝 Mô tả chi tiết các bước (Step-by-step):
-Khởi tạo: Người dùng mở ứng dụng TravelMate, tại màn hình Trang chủ (Home) nhấn vào nút + Tạo chuyến đi mới.
-
-Nhập thông tin cơ bản: Điền tên chuyến đi, mô tả ngắn gọn, chọn ảnh nền (cover photo) và xác định thời gian (ngày bắt đầu - ngày kết thúc).
-
-Thêm thành viên: Mời các thành viên khác trong nhóm cùng tham gia chuyến đi.
-
-Xác thực & Lưu trữ: Hệ thống kiểm tra tính hợp lệ của dữ liệu. Nếu hợp lệ, thông tin được lưu trữ xuống cơ sở dữ liệu PostgreSQL Backend.
-
-Hoàn tất: Ứng dụng tự động điều hướng người dùng chuyển thẳng vào màn hình Chi tiết Chuyến đi để bắt đầu lên kế hoạch.
+### 📝 Mô tả chi tiết các bước (Step-by-step):
+* **Khởi tạo:** Người dùng mở ứng dụng TravelMate, tại màn hình Trang chủ (Home) nhấn vào nút **`+ Tạo chuyến đi mới`**.
+* **Nhập thông tin cơ bản:** Điền tên chuyến đi, mô tả ngắn gọn, chọn ảnh nền (cover photo) và xác định thời gian (ngày bắt đầu - ngày kết thúc).
+* **Thêm thành viên:** Mời các thành viên khác trong nhóm cùng tham gia chuyến đi.
+* **Xác thực & Lưu trữ:** Hệ thống kiểm tra tính hợp lệ của dữ liệu. Nếu hợp lệ, thông tin được lưu trữ xuống cơ sở dữ liệu **PostgreSQL Backend**.
+* **Hoàn tất:** Ứng dụng tự động điều hướng người dùng chuyển thẳng vào màn hình **Chi tiết Chuyến đi** để bắt đầu lên kế hoạch.
