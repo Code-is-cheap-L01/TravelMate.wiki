@@ -11,8 +11,19 @@
 | - [Kênh phân phối 1]<br>- [Kênh phân phối 2] | - [Chi phí 1]<br>- [Chi phí 2] | - [Nguồn thu 1]<br>- [Nguồn thu 2] |
 
 ---
-
 ## 2. Unique Value Proposition (UVP)
 
-> **[Tuyên bố giá trị độc nhất: Điểm đặc biệt khiến người dùng lựa chọn ứng dụng của bạn thay vì các ứng dụng khác trên thị trường]**
-> TravelMate biến việc tổ chức một chuyến đi nhóm vốn rời rạc giữa các công cụ chat, ghi chú và bảng tính thành một quy trình liền mạch trong một ứng dụng duy nhất. Ứng dụng giải quyết triệt để sự đứt gãy thông tin giữa lịch trình, ngữ cảnh thực địa và quyết toán chi phí thông qua một chu trình khép kín.
+> **TravelMate – Một ứng dụng cho toàn bộ hành trình nhóm.**
+
+TravelMate biến việc tổ chức một chuyến đi nhóm vốn rời rạc giữa các công cụ **chat, ghi chú và bảng tính** thành một quy trình liền mạch trong một ứng dụng duy nhất.
+
+Ứng dụng giải quyết sự đứt gãy thông tin giữa:
+
+**Lịch trình → Ngữ cảnh thực địa → Chi phí → Quyết toán**
+
+### Điểm khác biệt
+
+- **Một nguồn dữ liệu thống nhất:** cả nhóm cùng nhìn thấy lịch trình và thông tin chuyến đi.
+- **Liền mạch trong chuyến đi:** GPS và thời gian giúp hiển thị hoạt động tiếp theo.
+- **Ghi chi phí nhanh:** chi phí được gắn với hoạt động và địa điểm.
+- **Quyết toán cuối chuyến:** tự động tổng hợp và tối ưu công nợ giữa các thành viên.
