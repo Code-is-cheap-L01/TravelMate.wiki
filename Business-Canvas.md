@@ -1,14 +1,14 @@
-# 💼 Business Model Canvas & UVP
+# Business Model Canvas & UVP
 
 ## 1. Business Model Canvas (BMC)
 
-| <div align="center">**Problem**</div> | <div align="center">**Solution**</div> | <div align="center">**Value**</div> |
+| <div align="center"><strong>Problem</strong></div> | <div align="center"><strong>Solution</strong></div> | <div align="center"><strong>Value</strong></div> |
 |---|---|---|
-| **Thực trạng & Nỗi đau:**<br>- *Thực trạng nào đang diễn ra?*<br>- *Nỗi đau của ai là nhức nhối nhất?*<br>- *Hậu quả nếu không giải quyết là gì?* | **Cơ chế & Phương pháp:**<br>- *Cơ chế/Phương pháp nào giải quyết vấn đề?*<br>- *Luồng xử lý cốt lõi hoạt động ra sao?*<br>- *MVP tập trung vào tính năng nào?* | **Cải thiện cụ thể:**<br>- *Người dùng nhận được lợi ích rõ rệt nào?*<br>- *Tuyên bố giá trị độc nhất (UVP) là gì?*<br>- *Thay đổi trải nghiệm ra sao?* |
-| <div align="center">**Advantage**</div> | <div align="center">**Customer/User**</div> | <div align="center">**Metrics**</div> |
-| **Điểm vượt trội:**<br>- *Tại sao cách làm này tốt hơn đối thủ?*<br>- *Tận dụng lợi thế di động (Mobile-native) nào?*<br>- *Điều gì khó bị sao chép?* | **Chân dung đối tượng:**<br>- *Ai là người trực tiếp trải nghiệm/sử dụng?*<br>- *Bối cảnh & đặc điểm hành vi của họ là gì?*<br>- *Ai là người quyết định/chi trả?* | **Đo lường định lượng:**<br>- *Giá trị được đo lường thế nào so với mốc cơ sở?*<br>- *Chỉ số thể hiện mức độ hoàn thành tác vụ?*<br>- *Thước đo tốc độ/hiệu năng thực tế?* |
-| <div align="center">**Channels**</div> | <div align="center">**Cost**</div> | <div align="center">**Revenue**</div> |
-| - Mobile App<br>- App Store / Google Play<br>- Cộng đồng sinh viên<br>- Social media | - Development & maintenance<br>- Server / database<br>- API<br>- Cloud storage | - Premium features<br>- Freemium<br>- Partnership |
+| - Dùng phân mảnh nhiều app<br>- Tin nhắn bị trôi, gõ lại địa điểm nhiều lần<br>- Quên ghi chi phí nhỏ, ngại đòi nợ, cãi vã | - Chu trình "All-in-one Contextual Loop"<br>- Lịch trình real-time & Live Trip Mode 1-chạm<br>- Ghi chi phí ngữ cảnh & quyết toán | - UVP: Điều hành chuyến đi khép kín liền mạch<br>- Thao tác 10 - 15s ngoài đường, quyết toán < 3 phút<br>- Triệt tiêu thất thoát quỹ, giảm áp lực trưởng đoàn |
+| <div align="center"><strong>Advantage</strong></div> | <div align="center"><strong>Customer/User</strong></div> | <div align="center"><strong>Metrics</strong></div> |
+| - Dữ liệu tập trung 1 Data Entity duy nhất<br>- Tận dụng GPS/Geofence & kiến trúc Offline-First<br>- Thuật toán tối ưu nợ ròng khó sao chép | - Nhóm 3 - 8 bạn trẻ du lịch tự túc 2 - 4 ngày<br>- Bối cảnh di chuyển ngoài đường, thao tác 1 tay<br>- Trưởng đoàn và toàn bộ các thành viên | - Nhập chi phí < 10s, quyết toán dứt điểm < 3 phút<br>- Tỷ lệ hoàn thành chặng > 90%, ghi chi phí > 80%<br>- Phản hồi Offline 0ms, đồng bộ real-time < 1s |
+| <div align="center"><strong>Channels</strong></div> | <div align="center"><strong>Cost</strong></div> | <div align="center"><strong>Revenue</strong></div> |
+| - Mobile App (.apk / .ipa)<br>- App Store / Google Play<br>- Cộng đồng sinh viên<br>- Social Media / Mạng xã hội | - Chi phí phát triển & bảo trì phần mềm<br>- Hạ tầng Server, Database & Realtime Sync<br>- Chi phí tích hợp API<br>- Cloud Storage | - Mô hình Freemium<br>- Gói Premium <br>- Hoa hồng Partnership |
 
 ---
 ## 2. Unique Value Proposition (UVP)
