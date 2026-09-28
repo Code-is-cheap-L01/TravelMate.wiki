@@ -35,3 +35,38 @@ Nếu chưa đăng nhập hoặc token hết hạn, hệ thống chuyển đến
 **Chọn phương thức xác thực**: Người dùng chọn đăng nhập bằng Email/Password truyền thống hoặc sử dụng tài khoản liên kết (Google SSO / Apple SSO).
 
 **Xác thực & Lưu trữ**: Backend kiểm tra thông tin. Nếu hợp lệ, hệ thống cấp phát Token, lưu vào thiết bị và điều hướng người dùng vào màn hình chính.
+
+## 2. Feature 2: Tạo chuyến đi & Lập lịch trình (Create Trip & Itinerary)
+
+### 🗺️ Sơ đồ luồng (User Flow Diagram)
+```mermaid
+graph TD
+    classDef startEnd fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef process fill:#bbf,stroke:#333,stroke-width:1px;
+    classDef decision fill:#ff9,stroke:#333,stroke-width:1px;
+
+    AA([Màn hình Trang chủ Home]) -->|Nhấn nút Tạo chuyến đi mới| BB[Nhập thông tin: Tên, Mô tả, Ảnh Cover, Ngày đi]:::process
+    BB --> CC[Thêm danh sách thành viên tham gia nhóm]:::process
+    CC --> DD[(Lưu dữ liệu chuyến đi xuống PostgreSQL Backend)]:::process
+    DD --> EE([Điều hướng đến màn hình Chi tiết Chuyến đi & Tab Itinerary]):::startEnd
+    
+    EE --> FF[Chọn ngày cụ thể: Day 1, Day 2,...]:::process
+    FF --> GG{Thao tác lập lịch trình?}:::decision
+    GG -->|Thêm hoạt động mới| HH[Nhập tên, địa điểm, thời gian, chi phí & ghi chú]:::process
+    GG -->|Sắp xếp lại| II[Kéo - thả Drag & Drop đổi thứ tự mốc thời gian]:::process
+    HH --> JJ[(Đồng bộ Realtime tức thì tới toàn bộ thành viên nhóm)]:::process
+    II --> JJ
+```
+
+📝 **Mô tả chi tiết các bước (Step-by-step):**
+**Khởi tạo chuyến đi**: Từ Trang chủ, người dùng nhấn nút + Tạo chuyến đi mới, điền thông tin chuyến đi (Tên, mô tả, ảnh nền, thời gian) và thêm thành viên nhóm. Dữ liệu được lưu vào PostgreSQL Backend.
+
+**Truy cập lịch trình**: Ứng dụng chuyển đến màn hình chi tiết, người dùng chọn tab Itinerary và chọn ngày cụ thể (Day 1, Day 2,...).
+
+**Quản lý hoạt động**:
+
+Thêm mới: Khai báo tên hoạt động, địa điểm, thời gian, chi phí dự kiến.
+
+Tùy chỉnh: Dùng tính năng Drag & Drop để kéo thả thay đổi lịch trình.
+
+**Đồng bộ thời gian thực**: Mọi cập nhật được đẩy lên server và đồng bộ realtime lập tức đến điện thoại của các thành viên khác trong nhóm.
