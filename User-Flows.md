@@ -1,4 +1,3 @@
-# 🔄 User Flow Diagrams
 # User Flow Diagrams
 
 Tài liệu mô tả luồng thao tác của người dùng (User Flow) cho các tính năng cốt lõi trong ứng dụng **TravelMate**.
@@ -24,16 +23,44 @@ graph TD
     G --> H[(Lưu dữ liệu vào PostgreSQL Backend)]:::process
     H --> I([Chuyển hướng đến màn hình Chi tiết Chuyến đi]):::startEnd
 
-## 2. Feature 2: [Tên tính năng cốt lõi 2, ví dụ: Đặt hàng / Thanh toán]
+📝 Mô tả chi tiết các bước (Step-by-step):
+Khởi tạo: Người dùng mở ứng dụng TravelMate, tại màn hình Trang chủ (Home) nhấn vào nút + Tạo chuyến đi mới.
 
-### 🖼️ Sơ đồ luồng (User Flow Diagram)
+Nhập thông tin cơ bản: Điền tên chuyến đi, mô tả ngắn gọn, chọn ảnh nền (cover photo) và xác định thời gian (ngày bắt đầu - ngày kết thúc).
 
-![User Flow 2](https://cdn.sanity.io/images/599r6htc/regionalized/03a47018a5029b7ee6e814ba825791f17d183024-2880x1440.png?q=75&fit=max&auto=format&dpr=0.75)
+Thêm thành viên: Mời các thành viên khác trong nhóm cùng tham gia chuyến đi.
 
-*(Chèn hình ảnh sơ đồ hoặc mã Mermaid tại đây)*
+Xác thực & Lưu trữ: Hệ thống kiểm tra tính hợp lệ của dữ liệu. Nếu hợp lệ, thông tin được lưu trữ xuống cơ sở dữ liệu PostgreSQL Backend.
 
-### 📝 Chi tiết từng bước (Step-by-Step)
+Hoàn tất: Ứng dụng tự động điều hướng người dùng chuyển thẳng vào màn hình Chi tiết Chuyến đi để bắt đầu lên kế hoạch.
 
-1. **Bước 1**: Người dùng chọn dịch vụ...
-2. **Bước 2**: Hệ thống tính toán chi phí...
-3. **Bước 3**: Giao dịch hoàn tất và gửi thông báo.
+2. Feature 2: Lập lịch trình (Itinerary Planning)
+🗺️ Sơ đồ luồng (User Flow Diagram)
+
+graph TD
+    classDef startEnd fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef process fill:#bbf,stroke:#333,stroke-width:1px;
+    classDef decision fill:#ff9,stroke:#333,stroke-width:1px;
+
+    AA([Truy cập Chi tiết Chuyến đi]) -->|Chọn Tab Itinerary| BB[Hiển thị danh sách các Ngày trong chuyến đi]:::process
+    BB --> CC[Chọn một ngày cụ thể: Day 1, Day 2,...]:::process
+    CC --> DD{Lựa chọn thao tác của người dùng?}:::decision
+    DD -->|Thêm hoạt động mới| EE[Nhập: Tên, Địa điểm, Thời gian, Chi phí, Ghi chú]:::process
+    EE --> FF[Lưu vào cơ sở dữ liệu lịch trình]:::process
+    DD --> GG[Sắp xếp lại thứ tự hoạt động]:::process
+    GG --> HH[Kéo - thả Drag & Drop thay đổi mốc thời gian]:::process
+    FF --> II([Đồng bộ Realtime hiển thị trực tiếp lên giao diện nhóm]):::startEnd
+    HH --> II
+
+📝 Mô tả chi tiết các bước (Step-by-step):
+Truy cập lịch trình: Từ màn hình chi tiết chuyến đi, người dùng chuyển sang tab Itinerary.
+
+Chọn ngày cụ thể: Hệ thống hiển thị danh sách các ngày theo timeline, người dùng chọn ngày cần lên lịch (Day 1, Day 2,...).
+
+Thêm hoặc sắp xếp hoạt động:
+
+Thêm mới: Nhập thông tin chi tiết bao gồm tên hoạt động, địa điểm, mốc thời gian, chi phí dự kiến và ghi chú.
+
+Sắp xếp: Sử dụng tính năng kéo-thả (Drag & Drop) để thay đổi thứ tự các mốc thời gian trong ngày một cách trực quan.
+
+Đồng bộ thời gian thực: Mọi thay đổi được hệ thống lưu lại và đồng bộ realtime tức thì đến thiết bị của toàn bộ các thành viên trong nhóm.
