@@ -15,4 +15,4 @@
 ## 2. Unique Value Proposition (UVP)
 
 > **[Tuyên bố giá trị độc nhất: Điểm đặc biệt khiến người dùng lựa chọn ứng dụng của bạn thay vì các ứng dụng khác trên thị trường]**
-TravelMate biến việc tổ chức một chuyến đi nhóm vốn rời rạc giữa các công cụ chat, ghi chú và bảng tính thành một quy trình liền mạch trong một ứng dụng duy nhất. Ứng dụng giải quyết triệt để sự đứt gãy thông tin giữa lịch trình, ngữ cảnh thực địa và quyết toán chi phí thông qua một chu trình khép kín.
+> TravelMate biến việc tổ chức một chuyến đi nhóm vốn rời rạc giữa các công cụ chat, ghi chú và bảng tính thành một quy trình liền mạch trong một ứng dụng duy nhất. Ứng dụng giải quyết triệt để sự đứt gãy thông tin giữa lịch trình, ngữ cảnh thực địa và quyết toán chi phí thông qua một chu trình khép kín.
