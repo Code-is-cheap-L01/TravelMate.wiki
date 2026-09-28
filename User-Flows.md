@@ -1,9 +1,5 @@
 # User Flow Diagrams
 
-Tài liệu mô tả luồng thao tác của người dùng (User Flow) cho các tính năng cốt lõi trong ứng dụng **TravelMate**.
-
----
-
 ## 1. Feature 1: Đăng nhập & Xác thực (Authentication)
 
 ### 🗺️ Sơ đồ luồng (User Flow Diagram)
@@ -53,7 +49,7 @@ graph TD
     II --> JJ
 ```
 ### 📝 Mô tả chi tiết các bước (Step-by-step):
-* **Khởi tạo chuyến đi:** Từ Trang chủ, người dùng nhấn nút `+ Tạo chuyến đi mới`, điền thông tin chuyến đi (Tên, mô tả, ảnh nền, thời gian) và thêm thành viên nhóm. Dữ liệu được lưu vào **PostgreSQL Backend**.
+* **Khởi tạo chuyến đi:** Từ Trang chủ, người dùng nhấn nút `+ Tạo chuyến đi mới`, điền thông tin chuyến đi (Tên, mô tả, ảnh nền, thời gian) và thêm thành viên nhóm. Dữ liệu được lưu vào **Database**.
 * **Truy cập lịch trình:** Ứng dụng chuyển đến màn hình chi tiết, người dùng chọn tab **Itinerary** và chọn ngày cụ thể (Day 1, Day 2,...).
 * **Quản lý hoạt động:** 
   * **Thêm mới:** Khai báo tên hoạt động, địa điểm, thời gian, chi phí dự kiến.
