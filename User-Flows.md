@@ -57,16 +57,10 @@ graph TD
     HH --> JJ[(Đồng bộ Realtime tức thì tới toàn bộ thành viên nhóm)]:::process
     II --> JJ
 ```
-
-📝 **Mô tả chi tiết các bước (Step-by-step):**
-**Khởi tạo chuyến đi**: Từ Trang chủ, người dùng nhấn nút + Tạo chuyến đi mới, điền thông tin chuyến đi (Tên, mô tả, ảnh nền, thời gian) và thêm thành viên nhóm. Dữ liệu được lưu vào PostgreSQL Backend.
-
-**Truy cập lịch trình**: Ứng dụng chuyển đến màn hình chi tiết, người dùng chọn tab Itinerary và chọn ngày cụ thể (Day 1, Day 2,...).
-
-**Quản lý hoạt động**:
-
-Thêm mới: Khai báo tên hoạt động, địa điểm, thời gian, chi phí dự kiến.
-
-Tùy chỉnh: Dùng tính năng Drag & Drop để kéo thả thay đổi lịch trình.
-
-**Đồng bộ thời gian thực**: Mọi cập nhật được đẩy lên server và đồng bộ realtime lập tức đến điện thoại của các thành viên khác trong nhóm.
+### 📝 Mô tả chi tiết các bước (Step-by-step):
+* **Khởi tạo chuyến đi:** Từ Trang chủ, người dùng nhấn nút `+ Tạo chuyến đi mới`, điền thông tin chuyến đi (Tên, mô tả, ảnh nền, thời gian) và thêm thành viên nhóm. Dữ liệu được lưu vào **PostgreSQL Backend**.
+* **Truy cập lịch trình:** Ứng dụng chuyển đến màn hình chi tiết, người dùng chọn tab **Itinerary** và chọn ngày cụ thể (Day 1, Day 2,...).
+* **Quản lý hoạt động:** 
+  * **Thêm mới:** Khai báo tên hoạt động, địa điểm, thời gian, chi phí dự kiến.
+  * **Tùy chỉnh:** Dùng tính năng **Drag & Drop** để kéo thả thay đổi lịch trình.
+* **Đồng bộ thời gian thực:** Mọi cập nhật được đẩy lên server và đồng bộ realtime lập tức đến điện thoại của các thành viên khác trong nhóm.
