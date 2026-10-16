@@ -1,34 +1,39 @@
-# MVP Features
+# Tính Năng Bản Phát Hành Đầu Tiên và User Stories
 
-## 1. Mục tiêu
-
-Lập danh sách toàn bộ tính năng dự kiến của TravelMate, ưu tiên hóa bằng Ma trận Tác động - Nỗ lực (Impact-Effort Matrix), từ đó lựa chọn và giải trình các tính năng cho bản phát hành đầu tiên (MVP).
-
-Bối cảnh sản phẩm: TravelMate giải quyết sự **đứt gãy thông tin** giữa 3 công cụ rời rạc (Chat, Google Maps, Splitwise) mà nhóm bạn trẻ/sinh viên (3–8 người) đang dùng khi đi du lịch ngắn ngày (2–4 ngày). Người dùng thao tác trong bối cảnh thực địa khắc nghiệt: đang di chuyển, mạng 4G chập chờn, chỉ có 10–15 giây để nhập liệu tại mỗi điểm dừng.
+Tài liệu này xác định phạm vi của bản phát hành đầu tiên cho TravelMate, phân loại mức độ ưu tiên bằng ma trận Tác động - Nỗ lực, giải trình tính khả thi trong một học kỳ và xây dựng hệ thống User Stories bắt nguồn từ các vấn đề thực tế.
 
 ---
 
-## 2. Danh sách toàn bộ tính năng dự kiến
+## 1. Mục Tiêu của Bản Phát Hành Đầu Tiên
 
-| #   | Tính năng                                  | Mô tả ngắn                                                                                                                                                      |
-| --- | ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | **Lịch Trình Cộng Tác**                    | Cả nhóm cùng thêm/kéo-thả lịch trình theo ngày, đồng bộ tức thì giữa các thiết bị.                                                                              |
-| 2   | **Live Trip Mode**                         | Màn hình thu nhỏ dành cho lúc di chuyển, tự động hiển thị hoạt động kế tiếp (Next Activity) dựa trên GPS + thời gian, có nút mở Google Maps 1 chạm.             |
-| 3   | **Ghi Chi Phí Tại Chỗ & Chốt Sổ Chi Tiêu** | Popup gợi ý ghi chi phí ngay khi rời điểm dừng, tự động gán địa điểm + người chia; thuật toán bù trừ công nợ ròng để tối thiểu số lần chuyển khoản cuối chuyến. |
-| 4   | Dự Báo Thời Tiết                           | Cập nhật thời tiết thời gian thực tại điểm đến, cảnh báo thời tiết xấu, gợi ý trang phục.                                                                       |
-| 5   | Checklist Chuẩn Bị                         | Danh sách đồ dùng chung, phân công phụ trách, theo dõi tiến độ chuẩn bị real-time.                                                                              |
-| 6   | Gợi Ý AI Thông Minh                        | Trợ lý AI đề xuất địa điểm ăn uống/vui chơi cá nhân hóa, tối ưu lộ trình theo ngân sách.                                                                        |
+Mục tiêu lớn nhất của nhóm là giúp các bạn trẻ đi du lịch tự túc có thể **vận hành chuyến đi trơn tru, không bị lạc nhịp lịch trình, ghi nhận đầy đủ chi tiêu tại chỗ dưới 10 giây và chốt nợ dứt điểm trong 3 phút**.
+
+### Luồng giá trị cốt lõi đi qua 5 bước:
+$$\text{Tạo chuyến đi và Mời bạn} \longrightarrow \text{Xem lịch trình trực tiếp} \longrightarrow \text{Mở Google Maps dẫn đường 1 chạm} \longrightarrow \text{Ghi hóa đơn điền sẵn dưới 10 giây} \longrightarrow \text{Bù trừ nợ ròng và Quét mã VietQR}$$
 
 ---
 
-## 3. Ma trận Impact – Effort
+## 2. Toàn Bộ Các Tính Năng Dự Kiến
+
+| # | Tính năng | Mô tả ngắn |
+| :-: | :--- | :--- |
+| **1** | **Lịch Trình Cộng Tác** | Cả nhóm cùng tạo và kéo thả sắp xếp các chặng dừng theo từng ngày, dữ liệu tự đồng bộ ngay lập tức giữa các máy. |
+| **2** | **Chế Độ Đi Đường Live Trip** | Màn hình tinh gọn khi đang di chuyển, tự hiển thị chặng kế tiếp và có nút mở thẳng Google Maps 1 chạm. |
+| **3** | **Ghi Chi Phí Tại Chỗ và Quyết Toán Nợ** | Gợi ý ghi hóa đơn ngay khi rời điểm dừng, tự gán tên quán và danh sách người cùng chia; thuật toán bù trừ nợ ròng và xuất mã VietQR thanh toán. |
+| **4** | **Dự Báo Thời Tiết** | Xem thời tiết tại điểm đến, cảnh báo mưa gió trước giờ xuất phát. |
+| **5** | **Bảng Kiểm Đồ Dùng Chuẩn Bị** | Danh sách đồ cá nhân và đồ dùng chung của nhóm, phân công người mang và theo dõi tiến độ chuẩn bị. |
+| **6** | **Gợi Ý Điểm Đến Bằng AI** | Trợ lý thông minh đề xuất quán ăn theo sở thích và ngân sách nhóm; tự sắp xếp lại thứ tự đường đi ngắn nhất. |
+
+---
+
+## 3. Ma Trận Tác Động - Nỗ Lực
 
 ```mermaid
 quadrantChart
-    title Impact-Effort Matrix - TravelMate
-    x-axis Low Effort --> High Effort
-    y-axis Low Impact --> High Impact
-    quadrant-1 Task trọng điểm
+    title Ma Trận Tác Động - Nỗ Lực của TravelMate
+    x-axis Nỗ lực thấp --> Nỗ lực cao
+    y-axis Tác động thấp --> Tác động cao
+    quadrant-1 Nhiệm vụ trọng tâm
     quadrant-2 Ưu tiên làm ngay
     quadrant-3 Làm khi rảnh
     quadrant-4 Tốn công ít lợi
@@ -40,60 +45,97 @@ quadrantChart
     Goi Y AI Thong Minh: [0.85, 0.45]
 ```
 
-| Tính năng                              | Impact                          | Effort     | Phân loại            |
-| -------------------------------------- | ------------------------------- | ---------- | -------------------- |
-| Lịch Trình Cộng Tác                    | Cao                             | Trung bình | **Ưu tiên làm ngay** |
-| Ghi Chi Phí Tại Chỗ & Chốt Sổ Chi Tiêu | Cao                             | Trung bình | **Ưu tiên làm ngay** |
-| Live Trip Mode                         | Cao                             | Cao        | **Task trọng điểm**  |
-| Dự Báo Thời Tiết                       | Trung bình                      | Thấp       | Làm khi rảnh         |
-| Checklist Chuẩn Bị                     | Trung bình                      | Thấp       | Làm khi rảnh         |
-| Gợi Ý AI Thông Minh                    | Trung bình–Cao (chưa chắc chắn) | Cao        | Tốn công, ít lợi     |
+### Bảng đánh giá và phân loại tính năng
 
-> **Ghi chú cách xếp loại:**
->
-> - _Lịch Trình Cộng Tác_ và _Ghi Chi Phí & Chốt Sổ Chi Tiêu_ có tác động cao vì trực tiếp giải quyết 2 trong 3 "nút thắt" chính (hỏi lịch trình liên tục, ngại ghi tiền/nợ chéo), nhưng effort ở mức trung bình vì có thể tận dụng các nền tảng đồng bộ real-time (VD: Firebase) và thuật toán bù trừ nợ (debt simplification) đã được chứng minh, phù hợp năng lực nhóm trong một học kỳ.
-> - _Live Trip Mode_ có tác động cao (là lợi thế độc bản trên di động, không thể thay thế bằng combo Chat+Maps) nhưng effort cao vì cần xử lý GPS, geofencing và thông báo nền — được xếp là **Task trọng điểm**: khó, tốn công, nhưng bắt buộc phải làm vì là điểm khác biệt cốt lõi của sản phẩm.
-> - _Dự Báo Thời Tiết_ và _Checklist Chuẩn Bị_ là các tính năng hỗ trợ, dễ làm nhưng không giải quyết trực tiếp bài toán lõi → đẩy sang giai đoạn sau.
-> - _Gợi Ý AI Thông Minh_ effort cao (cần tích hợp AI, dữ liệu huấn luyện/gợi ý) và tác động chưa được kiểm chứng ở giai đoạn MVP → tạm hoãn.
+| Tính năng | Mức độ tác động | Nỗ lực thực hiện | Phân loại | Quyết định của nhóm |
+| :--- | :--- | :--- | :--- | :---: |
+| **Lịch Trình Cộng Tác** | Cao, giải quyết trực tiếp việc trôi lịch trình | Trung bình, tận dụng cơ sở dữ liệu thời gian thực | **Ưu tiên làm ngay** | **Làm ngay** |
+| **Ghi Chi Phí và Quyết Toán Nợ** | Cao, giải quyết việc quên hóa đơn và ngại đòi nợ | Trung bình, dùng thuật toán nợ ròng và mã VietQR | **Ưu tiên làm ngay** | **Làm ngay** |
+| **Chế Độ Đi Đường Live Trip** | Cao, tạo sự khác biệt rõ rệt trên di động | Cao, cần xử lý định vị và chạy ngoại tuyến | **Nhiệm vụ trọng tâm** | **Làm ngay** |
+| **Dự Báo Thời Tiết** | Trung bình, chỉ là tiện ích phụ | Thấp, gọi API có sẵn | Làm khi rảnh | **Tạm hoãn** |
+| **Bảng Kiểm Đồ Dùng** | Trung bình, chỉ dùng trước chuyến đi | Thấp, thao tác danh sách đơn giản | Làm khi rảnh | **Tạm hoãn** |
+| **Gợi Ý Điểm Đến Bằng AI** | Chưa chắc chắn về giá trị thực tế | Cao, tốn chi phí và thuật toán phức tạp | Tốn công ít lợi | **Tạm hoãn** |
 
----
-
-## 4. Danh sách tính năng chọn cho MVP
-
-| Ưu tiên | Tính năng MVP                          |
-| ------- | -------------------------------------- |
-| 1       | Lịch Trình Cộng Tác                    |
-| 2       | Live Trip Mode                         |
-| 3       | Ghi Chi Phí Tại Chỗ & Chốt Sổ Chi Tiêu |
+### Cách nhóm giải trình về sự lựa chọn:
+- Tính năng *Lịch Trình Cộng Tác* và *Ghi Chi Phí và Quyết Toán Nợ* đánh trúng hai nỗi đau lớn nhất qua khảo sát là trôi tin nhắn và quên bill nhỏ. Mức độ nỗ lực vừa sức vì nhóm tận dụng các nền tảng thời gian thực như Supabase hoặc Firebase.
+- Tính năng *Chế Độ Đi Đường Live Trip* dù tốn nhiều công sức lập trình nhưng bắt buộc phải là **Nhiệm vụ trọng tâm**, vì đây là điểm ăn tiền của sản phẩm trên di động, giúp phân biệt TravelMate với các bảng tính hay ghi chú thông thường.
+- Ba tính năng còn lại gồm Thời tiết, Bảng kiểm đồ và Gợi ý AI được nhóm chủ động hoãn lại để tập trung làm thật tốt 3 tính năng cốt lõi trong thời gian một học kỳ.
 
 ---
 
-## 5. Giải trình chi tiết (Justification)
+## 4. Chi Tiết 3 Tính Năng Bắt Buộc Có Trong Bản Đầu Tiên
 
-### 5.1. Lịch Trình Cộng Tác
+### 1. Lịch Trình Cộng Tác
+- **Vấn đề giải quyết:** Tránh việc bàn lịch trình trên Zalo làm trôi tin nhắn và các thành viên hỏi đi hỏi lại đi đâu tiếp.
+- **Giá trị mang lại:** Tạo ra một nguồn thông tin chuẩn xác duy nhất cho cả nhóm cùng xem và cập nhật theo thời gian thực.
+- **Lý do bắt buộc phải có:** Đây là bộ khung dữ liệu cho toàn bộ hệ thống; không có lịch trình thì không có địa điểm để mở bản đồ hay gắn chi phí vào.
 
-- **Vấn đề giải quyết:** Hiện tại lịch trình được bàn trên chat (Zalo/Messenger) nên thông tin trôi nhanh, dẫn đến tình trạng "Bây giờ đi đâu tiếp?", "Ai đang giữ lịch mới nhất?".
-- **Giá trị MVP:** Tạo ra **một nguồn thông tin duy nhất (Single Source of Truth)** cho lịch trình, đồng bộ tức thì giữa các thiết bị mà không cần thoát/vào lại app.
-- **Vì sao bắt buộc có ở bản đầu tiên:** Đây là nền tảng dữ liệu (data backbone) mà 2 tính năng còn lại (Live Trip Mode, Chốt Sổ Chi Tiêu) phụ thuộc vào — không có lịch trình thì không có "địa điểm" và "hoạt động" để gắn chi phí hay điều hướng.
+### 2. Chế Độ Đi Đường Live Trip
+- **Vấn đề giải quyết:** Khắc phục sự bất tiện khi vừa chạy xe vừa phải tra cứu đường trên màn hình nhỏ lúc dừng đèn đỏ.
+- **Giá trị mang lại:** Tự động đưa thẻ điểm đến tiếp theo lên giữa màn hình kèm nút bấm 1 chạm mở thẳng Google Maps có sẵn tọa độ đến.
+- **Lý do bắt buộc phải có:** Đây là điểm khác biệt lớn nhất giữa TravelMate và các ứng dụng ghi chép tĩnh.
 
-### 5.2. Live Trip Mode
-
-- **Vấn đề giải quyết:** Người dùng đang di chuyển ngoài đường (tay xách nách mang/lái xe), mạng 4G chập chờn, chỉ có 10–15 giây thao tác — không thể lướt tìm thông tin như dùng Maps hay Chat thông thường.
-- **Giá trị MVP:** Tận dụng lợi thế độc bản của thiết bị di động (GPS + thời gian thực) để tự động đẩy hoạt động kế tiếp (Next Activity) lên đầu màn hình, tích hợp nút mở Google Maps 1 chạm và push notification cảnh báo trễ lịch.
-- **Vì sao bắt buộc có ở bản đầu tiên:** Đây chính là điểm khác biệt cốt lõi (USP) giữa TravelMate và combo Chat+Maps+Splitwise hiện tại — nếu bỏ tính năng này, sản phẩm chỉ còn là một app lịch trình thông thường, không giải quyết được bài toán "ngữ cảnh thực địa" đã đặt ra trong Bối cảnh & Đối tượng mục tiêu.
-
-### 5.3. Ghi Chi Phí Tại Chỗ & Chốt Sổ Chi Tiêu
-
-- **Vấn đề giải quyết:** Người dùng ngại mở app tính tiền giữa chừng chuyến đi → cuối chuyến quên bill hoặc thất thoát tiền; mất hàng giờ đối chiếu nợ chéo, gây tâm lý ngại ngùng về tài chính giữa bạn bè.
-- **Giá trị MVP:** Popup gợi ý ghi chi phí ngay khi rời điểm dừng (tự động điền sẵn tên địa điểm và người cùng chia), kết hợp thuật toán bù trừ công nợ ròng giúp giảm tối đa số lần chuyển khoản cần thực hiện khi cả nhóm chốt sổ.
-- **Vì sao bắt buộc có ở bản đầu tiên:** Đây là bước hoàn thiện "chu trình khép kín" (Lịch trình → Địa điểm → Chi phí → Người thụ hưởng) mà slogan dự án hướng tới; nếu thiếu tính năng này, sản phẩm chỉ giải quyết được 1/2 bài toán (điều hướng) mà bỏ ngỏ nút thắt tài chính — vốn là nguyên nhân gây mâu thuẫn nhóm lớn nhất theo khảo sát vấn đề.
+### 3. Ghi Chi Phí Tại Chỗ và Quyết Toán Nợ
+- **Vấn đề giải quyết:** Loại bỏ thói quen lười ghi bill ngoài đường dẫn đến hụt tiền quỹ, đồng thời chấm dứt cảnh ngồi cộng trừ nợ nần đau đầu sau chuyến đi.
+- **Giá trị mang lại:** Biểu mẫu tự điền sẵn tên quán và tên các bạn đi cùng, ghi nhận xong dưới 10 giây; cuối chuyến thuật toán tự triệt tiêu nợ lòng vòng và xuất mã VietQR để chuyển khoản dứt điểm.
+- **Lý do bắt buộc phải có:** Giúp khép kín toàn bộ chu trình chuyến đi từ lịch trình đến tiền bạc, giải quyết triệt để rào cản ngại ngùng về tài chính giữa bạn bè.
 
 ---
 
-## 6. Tính năng cho giai đoạn sau (Backlog)
+## 5. Kế Hoạch Xử Lý Các Rủi Ro Lớn
 
-| Tính năng           | Lý do hoãn                                                                                                                  |
-| ------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| Dự Báo Thời Tiết    | Impact thấp hơn 3 nút thắt chính; có thể tích hợp API thời tiết đơn giản ở phase 2.                                         |
-| Checklist Chuẩn Bị  | Hỗ trợ tốt nhưng không phải bài toán lõi; ưu tiên thấp hơn.                                                                 |
-| Gợi Ý AI Thông Minh | Effort cao, cần dữ liệu người dùng thực tế để huấn luyện/tinh chỉnh gợi ý — chỉ khả thi sau khi có MVP và dữ liệu kiểm thử. |
+1. **Rủi ro người dùng ngại tải app mới:**
+   - *Thực tế:* Hơn 50% người được khảo sát ngại đổi app hoặc lười tải ứng dụng mới về máy.
+   - *Cách xử lý của nhóm:* Làm thêm chế độ **Khách xem nhanh qua Web hoặc mã QR**. Thành viên phụ chỉ việc quét mã là xem được lịch trình trực tiếp và mã VietQR để trả tiền mà không bị ép phải tạo tài khoản rườm rà.
+2. **Rủi ro mất sóng mạng khi đi đèo dốc:**
+   - *Thực tế:* Gần 30% người dùng từng bị mất mạng làm gián đoạn chuyến đi.
+   - *Cách xử lý của nhóm:* Ứng dụng lưu toàn bộ dữ liệu lịch trình ngay trên bộ nhớ máy. Khi ghi nhận tiền lúc mất mạng, app vẫn lưu tức thì mà không báo lỗi, sau đó tự động đồng bộ ngầm lên máy chủ ngay khi điện thoại bắt lại được sóng 4G.
+
+---
+
+## 6. Danh Sách User Stories và Nguồn Gốc Thực Tế
+
+Mọi User Story đều được nhóm xây dựng dựa trên chuỗi liên kết:  
+$$\textbf{Vấn đề thực tế} \longrightarrow \textbf{Nhu cầu} \longrightarrow \textbf{Yêu cầu tính năng} \longrightarrow \textbf{User Story}$$
+
+### Câu chuyện 1: Lập lịch trình cộng tác
+- **Nguồn gốc:** Hơn một nửa số người khảo sát bị phiền vì trôi lịch trình trên Zalo.
+- **Nội dung:**  
+  *Là một* Trưởng đoàn du lịch,  
+  *Tôi muốn* cùng các thành viên kéo thả sắp xếp các điểm dừng theo từng ngày trên một màn hình chung có đồng bộ tức thì,  
+  *Để* cả nhóm luôn thống nhất một lịch trình mới nhất mà không bị lẫn lộn giữa các phiên bản cũ và mới.
+- **Tiêu chuẩn hoàn thành:**
+  - Hỗ trợ chia danh sách theo từng ngày rõ ràng.
+  - Kéo thả đổi thứ tự các chặng mượt mà.
+  - Các máy khác trong nhóm tự cập nhật thay đổi dưới 1 giây khi có mạng.
+
+### Câu chuyện 2: Dẫn đường 1 chạm ngoài thực địa
+- **Nguồn gốc:** Gần một nửa số người dùng chỉ có dưới 30 giây để kiểm tra điện thoại khi dừng xe ngoài đường.
+- **Nội dung:**  
+  *Là một* người đang chạy xe máy ngoài đường,  
+  *Tôi muốn* mở app thấy ngay chặng tiếp theo và bấm 1 nút để mở thẳng Google Maps với tọa độ đích có sẵn,  
+  *Để* tôi có thể tiếp tục chạy xe ngay mà không cần tấp vào lề gõ lại tên quán.
+- **Tiêu chuẩn hoàn thành:**
+  - Thẻ chặng kế tiếp hiển thị to rõ tên quán, giờ hẹn và khoảng cách.
+  - Bấm nút mở Google Maps phản hồi ngay dưới 1 giây.
+
+### Câu chuyện 3: Ghi hóa đơn điền sẵn thông tin dưới 10 giây
+- **Nguồn gốc:** Gần 58% người dùng hay quên hoặc bỏ qua các khoản tiền nhỏ dọc đường.
+- **Nội dung:**  
+  *Là một* thủ quỹ vừa thanh toán tiền ăn tại quán,  
+  *Tôi muốn* mở biểu mẫu ghi chi phí đã được tự động điền sẵn tên quán vừa ghé và tích sẵn tên các thành viên đi cùng,  
+  *Để* tôi chỉ cần gõ số tiền trên hóa đơn rồi bấm lưu trong vòng dưới 10 giây mà không lo bị sót bill.
+- **Tiêu chuẩn hoàn thành:**
+  - Tự động lấy tên quán từ chặng dừng vừa ghé thăm.
+  - Mặc định chọn tất cả thành viên trong đoàn, cho phép bấm bỏ chọn nhanh nếu có ai vắng mặt.
+  - Thao tác lưu xong dưới 10 giây và lưu được bình thường khi mất mạng.
+
+### Câu chuyện 4: Quyết toán nợ ròng và quét mã VietQR
+- **Nguồn gốc:** Hơn một phần ba người dùng thấy phiền khi phải nhắc nợ, và việc trả nợ thường kéo dài nhiều ngày sau chuyến đi.
+- **Nội dung:**  
+  *Là một* thành viên tham gia chuyến đi khi vừa về đến nhà,  
+  *Tôi muốn* nhìn rõ số tiền mình cần chuyển cho ai kèm mã VietQR có sẵn số tiền và nội dung,  
+  *Để* tôi quét mã trả nợ dứt điểm trong 30 giây mà không cần ngồi tính toán nợ chéo đau đầu.
+- **Tiêu chuẩn hoàn thành:**
+  - Thuật toán tự bù trừ nợ lòng vòng, chỉ hiện số lượng giao dịch ít nhất.
+  - Bấm vào khoản nợ sẽ tạo ra mã VietQR chứa đúng số tài khoản, số tiền và nội dung chuyển khoản.
