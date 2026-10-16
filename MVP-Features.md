@@ -1,4 +1,4 @@
-# Tính Năng Bản Phát Hành Đầu Tiên và User Stories
+# MVP Features
 
 Tài liệu này xác định phạm vi của bản phát hành đầu tiên cho TravelMate, phân loại mức độ ưu tiên bằng ma trận Tác động - Nỗ lực, giải trình tính khả thi trong một học kỳ và xây dựng hệ thống User Stories bắt nguồn từ các vấn đề thực tế.
 
