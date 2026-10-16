@@ -65,17 +65,17 @@ quadrantChart
 
 ## 4. Chi Tiết 3 Tính Năng Bắt Buộc Có Trong Bản Đầu Tiên
 
-### 1. Lịch Trình Cộng Tác
+### 4.1. Lịch Trình Cộng Tác
 - **Vấn đề giải quyết:** Tránh việc bàn lịch trình trên Zalo làm trôi tin nhắn và các thành viên hỏi đi hỏi lại đi đâu tiếp.
 - **Giá trị mang lại:** Tạo ra một nguồn thông tin chuẩn xác duy nhất cho cả nhóm cùng xem và cập nhật theo thời gian thực.
 - **Lý do bắt buộc phải có:** Đây là bộ khung dữ liệu cho toàn bộ hệ thống; không có lịch trình thì không có địa điểm để mở bản đồ hay gắn chi phí vào.
 
-### 2. Chế Độ Đi Đường Live Trip
+### 4.2. Chế Độ Đi Đường Live Trip
 - **Vấn đề giải quyết:** Khắc phục sự bất tiện khi vừa chạy xe vừa phải tra cứu đường trên màn hình nhỏ lúc dừng đèn đỏ.
 - **Giá trị mang lại:** Tự động đưa thẻ điểm đến tiếp theo lên giữa màn hình kèm nút bấm 1 chạm mở thẳng Google Maps có sẵn tọa độ đến.
 - **Lý do bắt buộc phải có:** Đây là điểm khác biệt lớn nhất giữa TravelMate và các ứng dụng ghi chép tĩnh.
 
-### 3. Ghi Chi Phí Tại Chỗ và Quyết Toán Nợ
+### 4.3. Ghi Chi Phí Tại Chỗ và Quyết Toán Nợ
 - **Vấn đề giải quyết:** Loại bỏ thói quen lười ghi bill ngoài đường dẫn đến hụt tiền quỹ, đồng thời chấm dứt cảnh ngồi cộng trừ nợ nần đau đầu sau chuyến đi.
 - **Giá trị mang lại:** Biểu mẫu tự điền sẵn tên quán và tên các bạn đi cùng, ghi nhận xong dưới 10 giây; cuối chuyến thuật toán tự triệt tiêu nợ lòng vòng và xuất mã VietQR để chuyển khoản dứt điểm.
 - **Lý do bắt buộc phải có:** Giúp khép kín toàn bộ chu trình chuyến đi từ lịch trình đến tiền bạc, giải quyết triệt để rào cản ngại ngùng về tài chính giữa bạn bè.
