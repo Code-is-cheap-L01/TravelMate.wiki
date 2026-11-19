@@ -5,6 +5,9 @@ Chào mừng bạn đến với trang Wiki tài liệu chính thức cho dự á
 ---
 
 ## Điều hướng và liên kết
+* 🎨 **[Behance](https://www.behance.net/gallery/258699167/TravelMate)**
+* 🌐 **[Landing Page](https://code-is-cheap-l01.github.io/TravelMate/)**
+* 🖌️ **[Figma](https://www.figma.com/community/file/1705247059990661043)**
 * 📊 **Bảng Github Project**: [Nhấn vào đây](https://github.com/orgs/Code-is-cheap-L01/projects/2/views/1)
 * 📚 **Tài liệu dự án**:
   1. [[Project Overview|Project-Overview]]
