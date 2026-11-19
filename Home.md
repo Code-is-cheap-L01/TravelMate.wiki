@@ -4,17 +4,22 @@ Chào mừng bạn đến với trang Wiki tài liệu chính thức cho dự á
 
 ---
 
-## Điều hướng và liên kết
-* 🎨 **[Behance](https://www.behance.net/gallery/258699167/TravelMate)**
-* 🌐 **[Landing Page](https://code-is-cheap-l01.github.io/TravelMate/)**
-* 🖌️ **[Figma](https://www.figma.com/community/file/1705247059990661043)**
-* 📊 **Bảng Github Project**: [Nhấn vào đây](https://github.com/orgs/Code-is-cheap-L01/projects/2/views/1)
-* 📚 **Tài liệu dự án**:
-  1. [[Project Overview|Project-Overview]]
-  2. [[Market Research|Market-Research]]
-  3. [[Business Canvas|Business-Canvas]]
-  4. [[MVP Features|MVP-Features]]
-  5. [[User Flows|User-Flows]]
+## 🔗 Điều hướng và liên kết
+
+### 🌐 Sản phẩm & Thiết kế
+- 🎨 [[Behance – TravelMate](https://www.behance.net/gallery/258699167/TravelMate)](https://www.behance.net/gallery/258699167/TravelMate)
+- 🌍 [[Landing Page](https://code-is-cheap-l01.github.io/TravelMate/)](https://code-is-cheap-l01.github.io/TravelMate/)
+- 🎨 [[Figma – Prototype](https://www.figma.com/community/file/1705247059990661043)](https://www.figma.com/community/file/1705247059990661043)
+
+### 📊 Quản lý dự án
+- [[GitHub Project Board](https://github.com/orgs/Code-is-cheap-L01/projects/2/views/1)](https://github.com/orgs/Code-is-cheap-L01/projects/2/views/1)
+
+### 📚 Tài liệu dự án
+1. [[Project Overview|Project-Overview]]
+2. [[Market Research|Market-Research]]
+3. [[Business Canvas|Business-Canvas]]
+4. [[MVP Features|MVP-Features]]
+5. [[User Flows|User-Flows]]
 
 ---
 
